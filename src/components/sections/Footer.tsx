@@ -1,5 +1,5 @@
 import { Link } from "@tanstack/react-router";
-import { Instagram, Facebook, Twitter } from "lucide-react";
+import { Instagram, Facebook, Twitter, Wheat } from "lucide-react";
 
 export function Footer() {
   return (
@@ -7,12 +7,10 @@ export function Footer() {
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-14">
         <div className="grid md:grid-cols-4 gap-10">
           <div className="md:col-span-2">
-            <Link to="/" className="flex items-center gap-2">
-              <span className="inline-block h-7 w-7 border-2 border-primary flex items-center justify-center text-[11px] font-display font-semibold text-background">
-                E
-              </span>
-              <span className="font-display text-2xl tracking-wide text-background">
-                Hearth &amp; Rye
+            <Link to="/" className="flex items-center gap-2.5">
+              <Wheat className="h-6 w-6 text-accent" strokeWidth={1.75} />
+              <span className="font-display text-2xl tracking-wide text-background leading-none">
+                Hearth <span className="text-accent">&amp;</span> Rye
               </span>
             </Link>
             <p className="mt-5 max-w-md text-sm text-background/65 leading-relaxed">
