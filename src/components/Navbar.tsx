@@ -46,7 +46,7 @@ export function Navbar() {
               E
             </span>
             <span className="font-display text-xl md:text-2xl tracking-wide">
-              Ember &amp; Oak
+              Hearth &amp; Rye
             </span>
           </Link>
 

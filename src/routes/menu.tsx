@@ -9,13 +9,13 @@ import { MENU, CATEGORIES } from "@/data/menu";
 export const Route = createFileRoute("/menu")({
   head: () => ({
     meta: [
-      { title: "Full Menu — Ember & Oak" },
+      { title: "Full Menu — Hearth & Rye" },
       {
         name: "description",
         content:
-          "Browse the full menu at Ember & Oak: starters, mains, hand-rolled pasta, desserts, and our American-led cellar.",
+          "Browse the full menu at Hearth & Rye: starters, mains, hand-rolled pasta, desserts, and our American-led cellar.",
       },
-      { property: "og:title", content: "Full Menu — Ember & Oak" },
+      { property: "og:title", content: "Full Menu — Hearth & Rye" },
       {
         property: "og:description",
         content:
@@ -55,7 +55,7 @@ function MenuPage() {
           <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 text-center">
             <span className="eyebrow">The Full Menu</span>
             <h1 className="mt-4 font-display text-5xl sm:text-6xl md:text-7xl leading-[1.05] text-foreground">
-              Tonight at <em className="italic font-light text-primary">Ember &amp; Oak</em>
+              Tonight at <em className="italic font-light text-primary">Hearth &amp; Rye</em>
             </h1>
             <p className="mt-5 max-w-xl mx-auto text-base sm:text-lg text-muted-foreground">
               Sourced from American farms, ranches, and waters. Served from open to last call.

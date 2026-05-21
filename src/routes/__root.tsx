@@ -72,9 +72,9 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
-      { title: "Ember & Oak — Modern American Chophouse" },
+      { title: "Hearth & Rye — Modern American Chophouse" },
       { name: "description", content: "Modern American cooking in downtown Manhattan." },
-      { property: "og:site_name", content: "Ember & Oak" },
+      { property: "og:site_name", content: "Hearth & Rye" },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
     ],

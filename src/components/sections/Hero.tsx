@@ -57,15 +57,15 @@ export function Hero() {
           className="max-w-3xl"
         >
           <span className="eyebrow text-background/90">
-            Modern American · Est. 2014 · New York
+            Modern American Tavern · Est. 2014 · New York
           </span>
           <h1 className="mt-5 font-display text-5xl sm:text-6xl md:text-7xl lg:text-[5.5rem] leading-[1.02] text-background text-shadow-hero">
-            Fire, smoke <em className="italic font-light text-primary-foreground/95">&amp;</em>
+            Open fire, <em className="italic font-light text-accent">aged whiskey</em>
             <br />
-            <span className="text-primary-foreground">honest</span> American cooking.
+            <span className="text-background">&amp; honest American cooking.</span>
           </h1>
           <p className="mt-6 max-w-xl text-base sm:text-lg text-background/90 text-shadow-hero">
-            A neighborhood chophouse in downtown Manhattan — dry-aged steaks, hand-rolled pasta, and a cellar built for long evenings.
+            A neighborhood tavern in downtown Manhattan — dry-aged steaks, wood-fired hearth plates, and a deep cellar of American whiskey.
           </p>
           <div className="mt-8 flex flex-wrap gap-3">
             <Link
