@@ -38,7 +38,7 @@ export function About() {
           </h2>
           <div className="mt-6 h-px w-16 bg-primary" />
           <p className="mt-6 text-base sm:text-lg text-muted-foreground leading-relaxed">
-            Chef Marcus Hale opened Ember &amp; Oak in 2014 with a stubborn idea: American cooking — honest, rooted, regional — deserves the same rigor as the world's great cuisines. A decade later, the room still hums with that same conviction.
+            Chef Marcus Hale opened Hearth &amp; Rye in 2014 with a stubborn idea: American cooking — honest, rooted, regional — deserves the same rigor as the world's great cuisines. A decade later, the room still hums with that same conviction.
           </p>
           <p className="mt-5 text-base text-muted-foreground leading-relaxed">
             We source from heritage ranches in Texas, oyster beds off Long Island, and farms a few hours upstate. The wood-fire grill runs from open to close. Everything else is made by hand, in-house, every day.

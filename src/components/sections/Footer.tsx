@@ -12,7 +12,7 @@ export function Footer() {
                 E
               </span>
               <span className="font-display text-2xl tracking-wide text-background">
-                Ember &amp; Oak
+                Hearth &amp; Rye
               </span>
             </Link>
             <p className="mt-5 max-w-md text-sm text-background/65 leading-relaxed">
@@ -54,7 +54,7 @@ export function Footer() {
         </div>
 
         <div className="mt-14 pt-8 border-t border-background/15 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs tracking-wider uppercase text-background/55">
-          <p>© {new Date().getFullYear()} Ember &amp; Oak. All rights reserved.</p>
+          <p>© {new Date().getFullYear()} Hearth &amp; Rye. All rights reserved.</p>
           <p>Crafted in New York</p>
         </div>
       </div>

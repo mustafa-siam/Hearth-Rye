@@ -12,13 +12,13 @@ import { Footer } from "@/components/sections/Footer";
 export const Route = createFileRoute("/")({
   head: () => ({
     meta: [
-      { title: "Ember & Oak — Modern American Chophouse in SoHo, NYC" },
+      { title: "Hearth & Rye — Modern American Chophouse in SoHo, NYC" },
       {
         name: "description",
         content:
-          "Dry-aged steaks, hand-rolled pasta, and a serious American cellar in downtown Manhattan. Reservations open nightly at Ember & Oak.",
+          "Dry-aged steaks, hand-rolled pasta, and a serious American cellar in downtown Manhattan. Reservations open nightly at Hearth & Rye.",
       },
-      { property: "og:title", content: "Ember & Oak — Modern American Chophouse in SoHo, NYC" },
+      { property: "og:title", content: "Hearth & Rye — Modern American Chophouse in SoHo, NYC" },
       {
         property: "og:description",
         content:

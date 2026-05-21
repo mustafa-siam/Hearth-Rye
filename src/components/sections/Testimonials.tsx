@@ -14,7 +14,7 @@ const QUOTES = [
     role: "Manhattan Magazine",
   },
   {
-    q: "Twelve years in and Ember & Oak still feels like a secret. The room. The fire. The crew. All of it.",
+    q: "Twelve years in and Hearth & Rye still feels like a secret. The room. The fire. The crew. All of it.",
     a: "Lena Park",
     role: "Regular since 2016",
   },
