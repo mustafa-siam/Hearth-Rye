@@ -1,6 +1,6 @@
 import { useEffect, useState } from "react";
 import { Link, useRouterState } from "@tanstack/react-router";
-import { Menu, X } from "lucide-react";
+import { Menu, X, Wheat } from "lucide-react";
 
 const LINKS = [
   { to: "/", label: "Home" },
