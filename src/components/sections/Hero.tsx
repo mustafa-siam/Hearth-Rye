@@ -56,7 +56,8 @@ export function Hero() {
           transition={{ duration: 0.9, ease: [0.22, 1, 0.36, 1] }}
           className="max-w-3xl"
         >
-          <span className="eyebrow text-background/90">
+          <span className="inline-flex items-center gap-3 text-[0.72rem] sm:text-xs font-medium tracking-[0.28em] uppercase text-accent text-shadow-hero">
+            <span className="h-px w-8 bg-accent/80" />
             Modern American Tavern · Est. 2014 · New York
           </span>
           <h1 className="mt-5 font-display text-5xl sm:text-6xl md:text-7xl lg:text-[5.5rem] leading-[1.02] text-background text-shadow-hero">
