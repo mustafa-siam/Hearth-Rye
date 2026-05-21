@@ -37,16 +37,13 @@ export function Navbar() {
     >
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <div className="flex h-16 md:h-20 items-center justify-between">
-          <Link to="/" className="flex items-center gap-2 group">
-            <span
-              className={`inline-block h-7 w-7 border-2 ${
-                solid ? "border-primary" : "border-current"
-              } flex items-center justify-center text-[11px] tracking-widest font-display font-semibold`}
-            >
-              E
-            </span>
-            <span className="font-display text-xl md:text-2xl tracking-wide">
-              Hearth &amp; Rye
+          <Link to="/" className="flex items-center gap-2.5 group">
+            <Wheat
+              className={`h-6 w-6 ${solid ? "text-primary" : "text-accent"} transition-colors`}
+              strokeWidth={1.75}
+            />
+            <span className="font-display text-xl md:text-2xl tracking-wide leading-none">
+              Hearth <span className="text-accent">&amp;</span> Rye
             </span>
           </Link>
 
