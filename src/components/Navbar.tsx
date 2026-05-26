@@ -57,8 +57,7 @@ export function Navbar() {
                 {l.label}
               </Link>
             ))}
-            <Link
-              to="/#contact"
+            <Link to="/" hash="contact"
               className="text-sm tracking-widest uppercase border border-current px-4 py-2 hover:bg-primary hover:text-primary-foreground hover:border-primary transition-colors"
             >
               Reserve
@@ -90,7 +89,7 @@ export function Navbar() {
               </Link>
             ))}
             <Link
-              to="/#contact"
+              to="/" hash="contact"
               className="mt-4 text-center text-sm tracking-widest uppercase bg-primary text-primary-foreground px-4 py-3"
             >
               Reserve a Table
