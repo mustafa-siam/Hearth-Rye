@@ -1,5 +1,5 @@
 import { useEffect, useState } from "react";
-import { Link, useRouterState } from "@tanstack/react-router";
+import { Link, useNavigate, useRouterState } from "@tanstack/react-router";
 import { Menu, X, Wheat } from "lucide-react";
 
 const LINKS = [
@@ -13,6 +13,7 @@ const LINKS = [
 export function Navbar() {
   const [scrolled, setScrolled] = useState(false);
   const [open, setOpen] = useState(false);
+  const navigate= useNavigate();
   const { location } = useRouterState();
   const onHome = location.pathname === "/";
   // Solid bar on inner pages; translucent over hero on home
@@ -37,7 +38,37 @@ export function Navbar() {
     >
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <div className="flex h-16 md:h-20 items-center justify-between">
-          <Link to="/" className="flex items-center gap-2.5 group">
+           <button
+  type="button"
+  onClick={() => {
+    navigate({ to: "/" });
+
+    const scrollToHero = () => {
+      const hero = document.getElementById("hero");
+      if (hero) {
+        hero.scrollIntoView({
+          behavior: "smooth",
+          block: "start",
+        });
+      }
+    };
+
+    // wait for route render
+    requestAnimationFrame(() => {
+      requestAnimationFrame(scrollToHero);
+    });
+  }}
+  className="flex items-center gap-2.5 group cursor-pointer"
+>
+  <Wheat
+              className={`h-6 w-6 ${solid ? "text-primary" : "text-accent"} transition-colors`}
+              strokeWidth={1.75}
+            />
+            <span className="font-display text-xl md:text-2xl tracking-wide leading-none">
+              Hearth <span className="text-accent">&amp;</span> Rye
+            </span>
+</button>
+          {/* <Link to="/" className="flex items-center gap-2.5 group">
             <Wheat
               className={`h-6 w-6 ${solid ? "text-primary" : "text-accent"} transition-colors`}
               strokeWidth={1.75}
@@ -45,7 +76,7 @@ export function Navbar() {
             <span className="font-display text-xl md:text-2xl tracking-wide leading-none">
               Hearth <span className="text-accent">&amp;</span> Rye
             </span>
-          </Link>
+          </Link> */}
 
           <nav className="hidden md:flex items-center gap-8">
             {LINKS.map((l) => (

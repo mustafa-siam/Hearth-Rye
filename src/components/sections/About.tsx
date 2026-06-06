@@ -1,5 +1,5 @@
 import { motion } from "framer-motion";
-import chef from "@/assets/about-chef.jpg";
+import chef from "@/assets/chef.png";
 
 export function About() {
   return (

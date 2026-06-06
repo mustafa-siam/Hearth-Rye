@@ -8,14 +8,50 @@ import g3 from "@/assets/gallery-3.jpg";
 import g4 from "@/assets/gallery-4.jpg";
 import g5 from "@/assets/gallery-5.jpg";
 import g6 from "@/assets/gallery-6.jpg";
+import g7 from "@/assets/g7.png";
+import g8 from "@/assets/g8.png";
 
 const IMAGES = [
-  { src: g1, alt: "Restaurant dining room with exposed brick" },
-  { src: g3, alt: "Chef working the line" },
-  { src: g2, alt: "Sommelier pouring wine tableside" },
-  { src: g4, alt: "Cocktail bar with backlit bottles" },
-  { src: g5, alt: "Guests enjoying dinner" },
-  { src: g6, alt: "Chef plating a dish with tweezers" },
+  { 
+    src: g1, 
+    alt: "Restaurant dining room with exposed brick",
+    span: "md:col-span-2 md:row-span-2" 
+  },
+  { 
+    src: g3, 
+    alt: "Chef working the line",
+    span: "" 
+  },
+  { 
+    src: g2, 
+    alt: "Sommelier pouring wine tableside",
+    span: "" 
+  },
+  { 
+    src: g4, 
+    alt: "Cocktail bar with backlit bottles",
+    span: "md:col-span-2" 
+  },
+  { 
+    src: g5, 
+    alt: "Guests enjoying dinner",
+    span: "" 
+  },
+  { 
+    src: g6, 
+    alt: "Chef plating a dish with tweezers",
+    span: "" 
+  },
+  { 
+    src: g7, 
+    alt: "Interior of the restaurant",
+    span: "" 
+  },
+  { 
+    src: g8, 
+    alt: "Bar area with vintage cocktails",
+    span: "" 
+  },
 ];
 
 export function Gallery() {
@@ -60,11 +96,23 @@ export function Gallery() {
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <SectionHeader
           eyebrow="Inside the Room"
-          title="The space, the people, the craft"
-          subtitle="A glimpse at the evenings we love most."
+          title="A feast for the eyes."
+          subtitle="A glimpse at the evenings we love most. From the kitchen, the bar, the dining room — and of course, the food."
         />
 
-        <div className="mt-14 grid grid-cols-2 md:grid-cols-3 gap-3 sm:gap-4">
+        <div 
+          className="
+            mt-14 
+            grid 
+            grid-cols-2 
+            auto-rows-[200px] 
+            gap-3 
+            grid-flow-dense 
+            md:grid-cols-4 
+            md:auto-rows-[240px] 
+            md:gap-4
+          "
+        >
           {IMAGES.map((img, idx) => (
             <motion.button
               key={idx}
@@ -73,18 +121,19 @@ export function Gallery() {
               initial={{ opacity: 0, y: 20 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true, margin: "-40px" }}
-              transition={{ duration: 0.45, delay: (idx % 6) * 0.05 }}
-              className={`group relative overflow-hidden border border-border/70 ${
-                idx === 0 || idx === 4 ? "md:row-span-2 md:col-span-1 aspect-[3/4] md:aspect-auto" : "aspect-square"
-              }`}
+              transition={{ duration: 0.5, delay: (idx % 6) * 0.05 }}
+              className={`group relative overflow-hidden rounded-2xl bg-muted border border-border/70 ${img.span}`}
+              aria-label={`Open image: ${img.alt}`}
             >
               <img
                 src={img.src}
                 alt={img.alt}
                 loading="lazy"
-                className="absolute inset-0 h-full w-full object-cover transition-transform duration-700 group-hover:scale-105"
+                className="h-full w-full object-cover transition-transform duration-[900ms] ease-out group-hover:scale-110"
               />
-              <div className="absolute inset-0 bg-foreground/0 group-hover:bg-foreground/20 transition-colors" />
+              
+              {/* Modern elegant gradient hover treatment */}
+              <div className="absolute inset-0 bg-gradient-to-t from-black/40 via-transparent to-transparent opacity-0 transition-opacity duration-500 group-hover:opacity-100" />
             </motion.button>
           ))}
         </div>
@@ -106,7 +155,7 @@ export function Gallery() {
               type="button"
               onClick={(e) => { e.stopPropagation(); close(); }}
               aria-label="Close"
-              className="absolute top-4 right-4 h-12 w-12 inline-flex items-center justify-center text-background hover:text-primary"
+              className="absolute top-4 right-4 h-12 w-12 inline-flex items-center justify-center text-background hover:text-primary transition-colors"
             >
               <X className="h-6 w-6" />
             </button>
@@ -114,7 +163,7 @@ export function Gallery() {
               type="button"
               onClick={(e) => { e.stopPropagation(); prev(); }}
               aria-label="Previous"
-              className="absolute left-2 sm:left-6 h-12 w-12 inline-flex items-center justify-center text-background hover:text-primary"
+              className="absolute left-2 sm:left-6 h-12 w-12 inline-flex items-center justify-center text-background hover:text-primary transition-colors"
             >
               <ChevronLeft className="h-8 w-8" />
             </button>
@@ -122,7 +171,7 @@ export function Gallery() {
               type="button"
               onClick={(e) => { e.stopPropagation(); next(); }}
               aria-label="Next"
-              className="absolute right-2 sm:right-6 h-12 w-12 inline-flex items-center justify-center text-background hover:text-primary"
+              className="absolute right-2 sm:right-6 h-12 w-12 inline-flex items-center justify-center text-background hover:text-primary transition-colors"
             >
               <ChevronRight className="h-8 w-8" />
             </button>
@@ -133,11 +182,11 @@ export function Gallery() {
                 initial={{ opacity: 0, x: 30 }}
                 animate={{ opacity: 1, x: 0 }}
                 exit={{ opacity: 0, x: -30 }}
-                transition={{ duration: 0.3 }}
+                transition={{ duration: 0.35, ease: [0.22, 1, 0.36, 1] }}
                 src={IMAGES[open].src}
                 alt={IMAGES[open].alt}
                 onClick={(e) => e.stopPropagation()}
-                className="max-h-[85vh] max-w-[90vw] object-contain border border-background/10"
+                className="max-h-[85vh] max-w-[90vw] object-contain rounded-lg shadow-2xl border border-background/10"
               />
             </AnimatePresence>
 

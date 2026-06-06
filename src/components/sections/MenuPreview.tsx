@@ -11,7 +11,7 @@ export function MenuPreview() {
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <SectionHeader
           eyebrow="The Menu"
-          title="From the kitchen, the grill & the cellar"
+          title="Curated with care."
           subtitle="A seasonal selection — eight plates from across the menu. Visit the full menu for everything we're serving tonight."
         />
         <div className="mt-14 grid grid-cols-2 md:grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-6">
@@ -24,7 +24,7 @@ export function MenuPreview() {
             to="/menu"
             className="group inline-flex items-center gap-3 bg-foreground text-background px-8 py-4 text-sm tracking-widest uppercase font-medium hover:bg-primary transition-colors"
           >
-            Load Full Menu
+            See Full Menu
             <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1" />
           </Link>
         </div>

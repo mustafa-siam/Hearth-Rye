@@ -72,7 +72,7 @@ function MenuPage() {
                 <button
                   key={c}
                   onClick={() => setCat(c)}
-                  className={`px-4 py-2 text-xs tracking-widest uppercase border transition-colors ${
+                  className={`px-4 py-2 text-xs cursor-pointer tracking-widest uppercase border transition-colors ${
                     cat === c
                       ? "bg-primary text-primary-foreground border-primary"
                       : "border-border text-foreground hover:border-primary hover:text-primary"
@@ -89,7 +89,7 @@ function MenuPage() {
                   <button
                     key={s}
                     onClick={() => setSpecial(s)}
-                    className={`px-3 py-2 text-xs tracking-widest uppercase border transition-colors ${
+                    className={`px-3 py-2 text-xs cursor-pointer tracking-widest uppercase border transition-colors ${
                       special === s
                         ? "bg-foreground text-background border-foreground"
                         : "border-border text-muted-foreground hover:text-foreground hover:border-foreground"

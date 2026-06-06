@@ -1,10 +1,10 @@
 import { useEffect, useState } from "react";
 import { AnimatePresence, motion } from "framer-motion";
 import { Link } from "@tanstack/react-router";
-import hero1 from "@/assets/hero-1.jpg";
+import hero1 from "@/assets/hero-1.png";
 import hero2 from "@/assets/hero-2.jpg";
-import hero3 from "@/assets/hero-3.jpg";
-import hero4 from "@/assets/hero-4.jpg";
+import hero3 from "@/assets/hero-3.png";
+import hero4 from "@/assets/hero-4.png";
 
 const SLIDES = [
   { src: hero1, alt: "Grilled American ribeye with herb butter" },
@@ -22,7 +22,9 @@ export function Hero() {
   }, []);
 
   return (
-    <section className="relative h-[100svh] min-h-[640px] w-full overflow-hidden text-background">
+    <section 
+    id="hero"
+    className="relative h-[100svh] min-h-[640px] w-full overflow-hidden text-background">
       {/* Slider */}
       <AnimatePresence mode="sync">
         <motion.div
@@ -60,8 +62,8 @@ export function Hero() {
             <span className="h-px w-8 bg-accent/80" />
             Modern American Tavern · Est. 2014 · New York
           </span>
-          <h1 className="mt-5 font-display text-5xl sm:text-6xl md:text-7xl lg:text-[5.5rem] leading-[1.02] text-background text-shadow-hero">
-            Open fire, <em className="italic font-light text-accent">aged whiskey</em>
+          <h1 className="mt-5 font-display text-4xl sm:text-6xl md:text-7xl lg:text-[5.5rem] leading-[1.1] text-background text-shadow-hero">
+            Open  <em className="italic font-light text-accent"> fire,whiskey</em>
             <br />
             <span className="text-background">&amp; honest American cooking.</span>
           </h1>
