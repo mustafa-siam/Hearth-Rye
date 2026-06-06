@@ -12,7 +12,7 @@ export function MenuPreview() {
         <SectionHeader
           eyebrow="The Menu"
           title="Curated with care."
-          subtitle="A seasonal selection — eight plates from across the menu. Visit the full menu for everything we're serving tonight."
+          subtitle="A seasonal selection — Visit the full menu for everything we're serving tonight."
         />
         <div className="mt-14 grid grid-cols-2 md:grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-6">
           {items.map((item, i) => (

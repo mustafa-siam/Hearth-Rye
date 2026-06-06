@@ -9,8 +9,8 @@ export function PopularDishes() {
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <SectionHeader
           eyebrow="Chef's Picks"
-          title="What guests are loving"
-          subtitle="A handful of plates our regulars keep coming back for. Sourced from American farms, ranches and waters."
+          title="guests are loving"
+          subtitle="A handful of plates our regulars work. Sourced from us farms,and waters."
         />
         <div className="mt-14 grid grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-6">
           {items.map((item, i) => (

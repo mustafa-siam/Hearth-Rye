@@ -97,7 +97,7 @@ export function Gallery() {
         <SectionHeader
           eyebrow="Inside the Room"
           title="A feast for the eyes."
-          subtitle="A glimpse at the evenings we love most. From the kitchen, the bar, the dining room — and of course, the food."
+          subtitle="From the kitchen, the bar, the dining room — and of course, the food."
         />
 
         <div 

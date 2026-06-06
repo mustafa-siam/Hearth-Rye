@@ -15,8 +15,8 @@ export function Contact() {
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <SectionHeader
           eyebrow="Get in Touch"
-          title="Find us or just say hello."
-          subtitle="We're on West Broadway, between Spring and Broome. Reservations recommended, walk-ins always welcome at the bar."
+          title="Find us or say hello."
+          subtitle="Reservations recommended, walk-ins always welcome at the bar."
         />
 
         <div className="mt-14 grid lg:grid-cols-2 gap-10 items-stretch">
